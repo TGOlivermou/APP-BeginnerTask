@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cadastro Task</title>
+  <link rel="stylesheet" href="cadastro.css" />
+  <style>
+     @import url('https://fonts.googleapis.com/css2?family=Changa+One:ital@0;1&display=swap');
+  </style>
+  
+</head>
+<body>
+  <img src="img/simbolo UNG.jpeg" alt="Logo UNG" class="img">
+
+  <div class="container">
+    <div class="sidebar">
+      <div class="sidebar-item" onclick="toggleDesc(this)">
+        <div class="circle-button">👨‍🎓</div>
+        <div class="arrow">▶</div>
+        <div class="desc-box">Organize suas tarefas! Não é lição, é obrigação.</div>
+      </div>
+
+      <div class="sidebar-item" onclick="toggleDesc(this)">
+        <div class="circle-button">📅</div>
+        <div class="arrow">▶</div>
+        <div class="desc-box">Agende suas entregas com antecedência.</div>
+      </div>
+
+      <div class="sidebar-item" onclick="toggleDesc(this)">
+        <div class="circle-button">💬</div>
+        <div class="arrow">▶</div>
+        <div class="desc-box">Converse com a IA sobre sua tarefa.</div>
+      </div>
+    </div>
+    <div class="form-section">
+      <h1>Bem vindo calouro</h1>
+    
+      <div class="form-group">
+        <span>👨‍🎓</span>
+        <input type="text" placeholder="Nome" />
+      </div>
+
+      <div class="form-group">
+        <span>@</span>
+        <input type="email" placeholder="E-mail" />
+      </div>
+
+      <div class="form-group">
+        <span>🔒</span>
+        <input type="password" placeholder="Senha" />
+      </div>
+
+      <div class="buttons">
+        <button class="cadastrar">Cadastrar</button>
+        
+        <button class="login">Tenho Login</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Script para setas -->
+    <script src="setas.js"></script>
+</body>
+</html>
